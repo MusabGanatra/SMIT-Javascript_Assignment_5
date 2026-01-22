@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    //pahla kam 
+    let numbers = [14, 15, 18, 78, 88, 98];
+    document.write(numbers)
+    if (numbers[0] > numbers[1] && numbers[0] > numbers[2] && numbers[0] > numbers[3] && numbers[0] > numbers[4] && numbers[0] > numbers[5]) {
+        document.write(`<br> in sab may sab say bara number ${numbers[0]} hay`)
+    } else if (numbers[1] > numbers[0] && numbers[1] > numbers[2] && numbers[1] > numbers[3] && numbers[1] > numbers[4] && numbers[1] > numbers[5]) {
+        document.write(`<br> in sab may sab say bara number ${numbers[1]} hay`)
+
+    } else if (numbers[2] > numbers[1] && numbers[2] > numbers[0] && numbers[2] > numbers[3] && numbers[2] > numbers[4] && numbers[2] > numbers[5]) {
+        document.write(`<br> in sab may sab say bara number ${numbers[2]} hay`)
+
+    } else if (numbers[3] > numbers[1] && numbers[3] > numbers[2] && numbers[3] > numbers[0] && numbers[3] > numbers[4] && numbers[3] > numbers[5]) {
+        document.write(`<br> in sab may sab say bara number ${numbers[3]} hay`)
+
+    } else if (numbers[4] > numbers[1] && numbers[4] > numbers[2] && numbers[4] > numbers[3] && numbers[4] > numbers[0] && numbers[4] > numbers[5]) {
+        document.write(`<br> in sab may sab say bara number ${numbers[4]} hay`)
+
+    } else {
+        document.write(`<br> in sab may sab say bara number ${numbers[5]} hay`)
+
+    }
+
+    //dosra kam even or odd 
+    let dosraKam = [14, 15, 18, 78, 88, 98];
+    document.write(`<hr> Find the even and odd number in this array? Here are some multiple number ${dosraKam}`);
+    evenNumbers = [];
+    oddNumbers = [];
+    for (let i = 0; i < dosraKam.length; i++) {
+        if (dosraKam[i] % 2 === 0) {
+            evenNumbers.push(dosraKam[i]);
+        } else {
+            oddNumbers.push(dosraKam[i]);
+        }
+    }
+    document.write(`<br>Here are some even number ${evenNumbers}`)
+    document.write(`<br>Here are some odd number ${oddNumbers}`)
+
+    // tisra kaam 
+    let tisraKam = [45, 58, 100, 65, 55, 85, 95];
+    document.write(`<hr> This student's marks list ${tisraKam}`)
+    for (let i = 0; i < tisraKam.length; i++) {
+        let marks = tisraKam[i];
+
+        if (marks >= 90 && marks <= 100) {
+            document.write(`<br>This student got ${marks} marks and grade is <b>A+</b>`);
+        }
+        else if (marks >= 80 && marks < 90) {
+            document.write(`<br>This student got ${marks} marks and grade is <b>A</b>`);
+        }
+        else if (marks >= 70 && marks < 80) {
+            document.write(`<br>This student got ${marks} marks and grade is <b>B</b>`);
+        }
+        else if (marks >= 60 && marks < 70) {
+            document.write(`<br>This student got ${marks} marks and grade is <b>C</b>`);
+        }
+        else if (marks >= 50 && marks < 60) {
+            document.write(`<br>This student got ${marks} marks and grade is <b>D</b>`);
+        }
+        else {
+            document.write(`<br>This student got ${marks} marks and is <b>Fail</b>`);
+        }
+    }
+
+    //choota kam
+    let chootaKam = [10, -5, 0, 25, -12];
+    document.write(`<hr>This is the multiple numbers <b> ${chootaKam} </b> and Find the nagative and positive numbers in this arrray`)
+    for (let i = 0; i < chootaKam.length; i++) {
+        if (chootaKam[i] > 0) {
+            document.write(`<br>${chootaKam[i]} is a Positive number`);
+        }
+        else if (chootaKam[i] < 0) {
+            document.write(`<br>${chootaKam[i]} is a Negative number`);
+        }
+        else {
+            document.write(`<br>${chootaKam[i]} is Zero`);
+        }
+    }
+
+    //panchwa kam
+    let panchwaKam = [5, 16, 25, 45, 62, 12, 19, 70];
+    document.write(`<hr>This is multiple ages and your work is classify the ages`);
+    for (let i = 0; i < panchwaKam.length; i++) {
+        if (panchwaKam[i] >= 0 && panchwaKam[i] <= 12) {
+            document.write(`<br>Age ${panchwaKam[i]} is : Child`);
+        }
+        else if (panchwaKam[i] >= 13 && panchwaKam[i] <= 19) {
+            document.write(`<br>Age ${panchwaKam[i]} is : Teenager`);
+        }
+        else if (panchwaKam[i] >= 20 && panchwaKam[i] <= 59) {
+            document.write(`<br>Age ${panchwaKam[i]} is : Adult`);
+        }
+        else {
+            document.write(`<br>Age ${panchwaKam[i]} is : Senior`);
+        }
+    }
+
+    //chatta kam
+
+    //chatta kam ki pahli cheez
+    let chattaKam1 = [25, 10, 45, 2, 89, 5, 30];
+    document.write(`<hr> This is a randum number list <b>${chattaKam1}</b> and find the smallest number`)
+    let smallest = chattaKam1[0];
+    for (let i = 1; i < chattaKam1.length; i++) {
+        if (chattaKam1[i] < smallest) {
+            smallest = chattaKam1[i];
+        } else {
+            console.log("no smallest number");
+        }
+    }
+    document.write(`<br>Sab se chhota number hai: <b>${smallest}</b>`);
+
+    //chatta kam ki dosri cheez
+    let temperatures = [5, 12, 28, 35, 8, 30];
+    let hotTemperatures = [];
+    let coldTemperatures = [];
+    let moderateTemperatures = [];
+    document.write(`<hr> This is multiple tempratures ${temperatures} and your work is classify the tempratures`);
+    for (let i = 0; i < temperatures.length; i++) {
+        if (temperatures[i] > 30) {
+            hotTemperatures.push(temperatures[i])
+            console.log(`<br>${temperatures[i]}°C is Hot`);
+        }
+        else if (temperatures[i] < 10) {
+            coldTemperatures.push(temperatures)
+            console.log(`<br>${temperatures[i]}°C is Cold`);
+        }
+        else {
+            moderateTemperatures.push(temperatures[i])
+            console.log(`<br>${temperatures[i]}°C is Moderate`);
+        }
+    }
+    document.write(`<br> This is a hot temperatures list "${hotTemperatures}" <br> This is a cold temperatures list "${coldTemperatures}" <br> And This is a moderate temperatures list "${moderateTemperatures}"`)
+
+    //satwa kam
+    let satwaKam = [1996, 2000, 1900, 2021, 2024];
+    document.write(`<hr> This is a years list <b>${satwaKam}</b> and your work is find leap years `);
+    let leapYears = [];
+    let noLeapYears = [];
+    for (let i = 0; i < satwaKam.length; i++) {
+        let year = satwaKam[i];
+        if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+            leapYears.push(year)
+            console.log(`<br>${year} is a Leap Year`);
+        } else {
+            noLeapYears.push(year)
+            console.log(`<br>${year} is Not a Leap Year`);
+        }
+    }
+    document.write(`<br>This is a leap years list <b>${leapYears}</b> <br> This is a unleap years list <b>${noLeapYears}</b>  `)
+</script>
+
+</html>
